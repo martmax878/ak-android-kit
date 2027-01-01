@@ -1,0 +1,8 @@
+*.apk
+*.aab
+*.zip
+*_Data/
+Library/
+Temp/
+Build/
+Builds/
